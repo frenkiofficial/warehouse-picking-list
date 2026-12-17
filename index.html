@@ -1,0 +1,19 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warehouse Picking List</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Warehouse Picking List</h1><p>Pick today's orders shelf by shelf. Tick each line as it goes in the tote — orders turn ready to pack when every line is picked.</p></div>
+<div class="actions"><button id="addUrgent" class="primary">Add urgent pick</button><button id="resetBtn">Reset day</button></div></header>
+<section class="stats">
+<div class="card"><span>Pick lines</span><strong id="stLines">–</strong></div>
+<div class="card"><span>Units to pick</span><strong id="stUnits">–</strong></div>
+<div class="card"><span>Lines picked</span><strong id="stPicked">–</strong></div>
+<div class="card"><span>Orders ready to pack</span><strong id="stReady">–</strong></div>
+</section>
+<div class="toolbar" id="filters"></div>
+<main>
+<section class="panel"><h2>Picking list</h2><div id="list"></div></section>
+<aside class="panel"><h2>Order progress</h2><div id="orders"></div>
+<h2 style="margin-top:20px">Fastest route</h2><p id="route"></p><p class="note" id="note"></p></aside>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
